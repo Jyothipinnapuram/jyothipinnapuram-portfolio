@@ -1,0 +1,156 @@
+{
+  "Projects": [
+    {
+      "show": true,
+      "title": "Xiphias Immigration",
+      "desc": [
+        "As an SEO Analyst at XIPHIAS Immigration, I was responsible for building and scaling the organic search presence of one of the industry's largest immigration websites. Working across a website of more than 600+ pages, I managed end-to-end SEO activities, ensuring every page was optimized to improve visibility, search rankings, user experience, and lead generation.",
+        "My work extended across major immigration service categories, including Citizenship by Investment, Residency by Investment, Skilled Migration, Business & Investor Visas, Student Visas, Work Permits, Family Sponsorship, and country-specific immigration programs. I researched, planned, wrote, optimized, and continuously improved content for numerous destination countries, aligning every page with user search intent and SEO best practices.",
+        "Beyond website optimization, I created blogs, articles, immigration news updates, and LinkedIn newsletters while developing keyword strategies, optimizing metadata, improving internal linking, and maintaining consistent on-page SEO across the website.",
+        "I also managed the company's Google Business Profile (GMB), supported social media content, collaborated with content writers and developers, monitored website performance, resolved technical SEO issues, and contributed to strengthening the company's organic visibility across highly competitive immigration markets."
+      ],
+"highlights": [
+  "Optimized SEO across 600+ pages of a live immigration website",
+  "Led SEO during the WordPress → Next.js website migration",
+  "Contributed to frontend implementation while preserving SEO best practices",
+  "Created and optimized country-specific content for Citizenship, Residency, Skilled Migration, and Visa programs",
+  "Managed Google Business Profile (GMB) and supported social media content strategy",
+  "Monitored website performance using Google Analytics 4 and Google Search Console with regular SEO reporting"
+],
+      "year": "2025",
+      "preview": "https://www.xiphiasimmigration.com/",
+      "code": "",
+      "thumbnail": "/image/projects/seo/xiphias-immigration/xiphias-immigration-thumbnail.jpg",
+      "images": [
+        "/image/projects/seo/xiphias-immigration/xiphias-1.jpg",
+        "/image/projects/seo/xiphias-immigration/xiphias-2.jpg",
+        "/image/projects/seo/xiphias-immigration/xiphias-3.jpg",
+        "/image/projects/seo/xiphias-immigration/xiphias-4.jpg"
+      ],
+      "tech": [
+        "SEO",
+        "Technical SEO",
+        "Google Search Console",
+        "GA4",
+        "On Page SEO",
+        "Content Strategy",
+        "Keyword Research",
+        "Lead Generation"
+      ],
+      "slug": "xiphias-immigration",
+      "category": [1, 4]
+    },
+
+    {
+      "show": true,
+      "title": "Xiphias Superfoods",
+"desc": [
+  "XIPHIAS Superfoods was a growing Shopify-based e-commerce brand where I worked on rebuilding and optimizing the website from the ground up. I contributed to the website redesign, updated layouts and content, and ensured every page was structured for both users and search engines.",
+  "I wrote and optimized product descriptions, collection pages, landing pages, and blogs while implementing on-page SEO, keyword research, metadata optimization, and internal linking across the entire website.",
+  "Starting with a newly optimized website, I submitted it to Google, monitored indexing through Google Search Console, and continuously improved its organic performance. Within five months, the website grew from virtually no search presence to over 1,000 organic impressions through consistent SEO and content optimization.",
+  "Alongside website SEO, I managed the brand's Google Business Profile (GMB),Google Merchant Center, created social media content, monitored website performance using Google Analytics and Search Console, and supported the overall digital growth of the brand."
+],
+"highlights": [
+  "Redesigned and optimized a Shopify e-commerce website",
+  "Performed end-to-end SEO across the entire website",
+  "Created product, collection, landing page, and blog content",
+  "Increased organic search visibility to 1K+ impressions within 5 months",
+  "Managed Google Business Profile (GMB) and social media content",
+  "Monitored performance using Google Analytics and Google Search Console"
+],
+      "year": "2025",
+      "preview": "https://www.xiphiassuperfoods.com/",
+      "code": "",
+      "thumbnail": "/image/projects/seo/xiphias-superfoods/xiphias-superfoods-thumbnail.jpg",
+      "images": [
+        "/image/projects/seo/xiphias-superfoods/superfoods-1.jpg",
+        "/image/projects/seo/xiphias-superfoods/superfoods-2.jpg",
+        "/image/projects/seo/xiphias-superfoods/superfoods-3.jpg",
+        "/image/projects/seo/xiphias-superfoods/superfoods-4.jpg"
+      ],
+      "tech": [
+        "Shopify",
+        "SEO",
+        "Google Ads",
+        "Meta Ads",
+        "Product SEO",
+        "Content Marketing",
+        "Social Media Marketing"
+      ],
+      "slug": "xiphias-superfoods",
+      "category": [1, 2, 3, 5]
+    },
+
+    {
+      "show": true,
+      "title": "Physora Physio",
+"desc": [
+  "This is an ongoing freelance project where I designed and built the entire physiotherapy clinic website on Hostinger. I continue to manage every aspect of the website, including design updates, content creation, SEO, and regular maintenance.",
+  "As the clinic expanded its services, I continuously created, modified, and optimized pages, updated URLs, improved metadata, and implemented on-page and technical SEO to strengthen the website's search performance.",
+  "I managed the website's indexing through Google Search Console, increasing indexed pages from just 2 to nearly 60 while growing the site's organic visibility from zero impressions to a steadily increasing search presence through consistent optimization and weekly blog publishing.",
+  "Beyond the website, I manage the clinic's Instagram and Facebook through Meta Business Suite, create regular social media content, update existing website content, and continue improving the site's SEO and user experience as an ongoing project."
+],
+"highlights": [
+  "Grew organic visibility from 0 to steadily increasing impressions",
+  "Weekly blog publishing and continuous content optimization",
+  "Managed technical SEO, metadata, URL structure, and on-page SEO",
+  "Managed Instagram and Facebook using Meta Business Suite"
+],
+      "year": "2025",
+      "preview": "https://physoraphysio.com/",
+      "code": "",
+      "thumbnail": "/image/projects/seo/physora/physora-thumbnail.jpg",
+      "images": [
+        "/image/projects/seo/physora/physora-1.jpg",
+        "/image/projects/seo/physora/physora-2.jpg",
+        "/image/projects/seo/physora/physora-3.jpg",
+        "/image/projects/seo/physora/physora-4.jpg"
+      ],
+      "tech": [
+        "Hostinger",
+        "Website Design",
+        "SEO",
+        "Local SEO",
+        "Content Marketing",
+        "Social Media",
+        "Lead Generation"
+      ],
+      "slug": "physora-physio",
+      "category": [1, 2, 5]
+    },
+
+    {
+      "show": true,
+      "title": "Xiphias Projects",
+"desc": [
+  "XIPHIAS Projects was a supporting brand where I managed the website's ongoing SEO and content activities. My role focused on maintaining technical SEO, publishing regular content, and ensuring the website remained optimized for search engines.",
+  "Alongside website optimization, I wrote weekly blog articles, created LinkedIn newsletters, managed the company's social media presence, and implemented technical SEO improvements to support the brand's overall digital visibility."
+],
+"highlights": [
+  "Managed social media across multiple platforms",
+  "Published weekly SEO-optimized blog articles",
+  "Created LinkedIn newsletters and content",
+  "Monitored website performance and SEO health"
+],
+      "year": "2025",
+      "preview": "https://www.xiphiasprojects.com/",
+      "code": "",
+      "thumbnail": "/image/projects/seo/xiphias-projects/xiphias-projects-thumbnail.jpg",
+      "images": [
+        "/image/projects/seo/xiphias-projects/project-1.jpg",
+        "/image/projects/seo/xiphias-projects/project-2.jpg",
+        "/image/projects/seo/xiphias-projects/project-3.jpg",
+        "/image/projects/seo/xiphias-projects/project-4.jpg"
+      ],
+      "tech": [
+        "SEO",
+        "Technical SEO",
+        "On Page SEO",
+        "Content Optimization",
+        "Brand Strategy"
+      ],
+      "slug": "xiphias-projects",
+      "category": [1, 4]
+    }
+  ]
+}
